@@ -11,6 +11,7 @@ Kashmira Kale (shadow)
 **SMEs:**
 Michele Montandon
 Meg Itoh
+Hele Dale
 Rachel Golin
 Mackenzie Hurlston
 David Sullivan
