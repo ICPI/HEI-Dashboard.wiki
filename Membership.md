@@ -19,7 +19,7 @@ David Sullivan
 Leigh Tally (M&E)
 Geller (SIMS)
 
-Collaborators:
+**Collaborators:**
 Heather Watts (OGAC)
 Jenny Albertini (OGAC)
 Erin Rottinghaus (Lab)
